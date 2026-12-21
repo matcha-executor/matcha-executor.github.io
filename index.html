@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Matcha Executor Download for Windows | LuaVM Reference and Compatibility</title>
+
+<meta name="description" content="Explore Matcha Executor for Roblox on Windows. Public listings describe a Licensed lifetime product with no key-system gate; review its Executor-LuaVM product category, documentation and compatibility limitations.">
+
+<meta name="keywords" content="Matcha Executor, Matcha Roblox, Matcha Windows, Roblox Executor LuaVM product, Matcha lifetime access, Matcha no key">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="Matcha Executor">
+<meta name="theme-color" content="#65a30d">
+<meta name="google-site-verification" content="X6CEKOWnezZ3pGUCFxZOVlL3Tksyxm17T8btWMQK3fQ" />
+
+<link rel="canonical" href="https://matcha-executor.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Matcha Executor for Roblox | Windows Product Overview">
+<meta property="og:description" content="A practical overview of Matcha Executor, including its reported lifetime license, no-key listing and important differences from a traditional script executor.">
+<meta property="og:url" content="https://matcha-executor.github.io/">
+<meta property="og:image" content="https://matcha-executor.github.io/preview.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Matcha Executor for Roblox | Windows Product Overview">
+<meta name="twitter:description" content="A practical overview of Matcha Executor, including its reported lifetime license, no-key listing and important differences from a traditional script executor.">
+<meta name="twitter:image" content="https://matcha-executor.github.io/preview.jpg">
+
+<!-- Schema -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"Matcha Executor",
+  "applicationCategory":"DeveloperApplication",
+  "operatingSystem":"Windows 10, Windows 11",
+  "description":"An informational overview of Matcha, a Licensed Windows Roblox Executor product. Public listings describe lifetime access and no key-system gate; related Matcha LuaVM documentation describes a distinct Executor emulation environment.",
+
+
+
+
+
+  "url":"https://matcha-executor.github.io/"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#050816;
+  color:#ffffff;
+  overflow-x:hidden;
+  line-height:1.8;
+}
+
+body::before{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#65a30d35,transparent 70%);
+  top:-250px;
+  left:-250px;
+  z-index:-1;
+}
+
+body::after{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#16a34a35,transparent 70%);
+  bottom:-250px;
+  right:-250px;
+  z-index:-1;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:999;
+  backdrop-filter:blur(18px);
+  background:rgba(5,8,22,.8);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 0;
+}
+
+.logo{
+  font-size:1.8rem;
+  font-weight:900;
+  background:linear-gradient(to right,#bef264,#86efac);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:28px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#dbeafe;
+  font-weight:500;
+  transition:.3s;
+}
+
+.nav-links a:hover{
+  color:#ffffff;
+}
+
+.download-btn{
+  background:linear-gradient(135deg,#65a30d,#16a34a);
+  padding:14px 24px;
+  border-radius:14px;
+  color:#fff !important;
+  font-weight:700;
+  box-shadow:0 10px 30px rgba(101,163,13,.35);
+}
+
+.hero{
+  min-height:95vh;
+  display:flex;
+  align-items:center;
+  text-align:center;
+  padding:100px 0;
+}
+
+.hero h1{
+  font-size:4.8rem;
+  line-height:1.05;
+  margin-bottom:25px;
+  font-weight:900;
+}
+
+.gradient{
+  background:linear-gradient(to right,#bef264,#86efac);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  max-width:950px;
+  margin:auto;
+  color:#cbd5e1;
+  font-size:1.15rem;
+}
+
+.hero-buttons{
+  margin-top:40px;
+  display:flex;
+  gap:18px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:18px 32px;
+  border-radius:18px;
+  text-decoration:none;
+  font-weight:800;
+  transition:.3s;
+}
+
+.primary{
+  background:linear-gradient(135deg,#65a30d,#16a34a);
+  color:#fff;
+  box-shadow:0 20px 40px rgba(101,163,13,.35);
+}
+
+.secondary{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+  color:#fff;
+}
+
+.btn:hover{
+  transform:translateY(-4px);
+}
+
+.stats{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.stat-card{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+  backdrop-filter:blur(12px);
+  transition:.3s;
+}
+
+.stat-card:hover{
+  transform:translateY(-5px);
+  border-color:#65a30d;
+}
+
+.stat-card h3{
+  font-size:2rem;
+  margin-bottom:10px;
+}
+
+section{
+  padding:100px 0;
+}
+
+.section-title{
+  text-align:center;
+  font-size:2.8rem;
+  margin-bottom:20px;
+  font-weight:900;
+}
+
+.section-sub{
+  text-align:center;
+  color:#cbd5e1;
+  max-width:900px;
+  margin:auto auto 60px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:24px;
+}
+
+.feature{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+  transition:.3s;
+}
+
+.feature:hover{
+  transform:translateY(-5px);
+  border-color:#16a34a;
+}
+
+.feature h3{
+  margin-bottom:18px;
+  font-size:1.35rem;
+}
+
+.feature p{
+  color:#cbd5e1;
+}
+
+.steps{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:24px;
+}
+
+.step{
+  position:relative;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+}
+
+.step span{
+  position:absolute;
+  top:15px;
+  right:20px;
+  font-size:3rem;
+  font-weight:900;
+  color:#ffffff12;
+}
+
+.faq{
+  max-width:900px;
+  margin:auto;
+}
+
+.faq-item{
+  margin-bottom:18px;
+  border-radius:18px;
+  overflow:hidden;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+}
+
+.faq-question{
+  padding:24px;
+  cursor:pointer;
+  font-weight:700;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.faq-answer{
+  max-height:0;
+  overflow:hidden;
+  transition:.4s;
+  padding:0 24px;
+  color:#cbd5e1;
+}
+
+.faq-item.active .faq-answer{
+  max-height:300px;
+  padding:0 24px 24px;
+}
+
+footer{
+  padding:50px 0;
+  border-top:1px solid rgba(255,255,255,.08);
+  text-align:center;
+  color:#94a3b8;
+}
+
+.sticky-download{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  z-index:999;
+}
+
+.sticky-download a{
+  text-decoration:none;
+  color:#fff;
+  font-weight:800;
+  padding:18px 28px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#65a30d,#16a34a);
+  display:inline-block;
+  box-shadow:0 15px 40px rgba(101,163,13,.35);
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.05);}
+  100%{transform:scale(1);}
+}
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:3rem;
+  }
+
+  .nav-links{
+    display:none;
+  }
+
+  .section-title{
+    font-size:2rem;
+  }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+Matcha Executor
+</div>
+
+<div class="nav-links">
+
+<a href="#features">Features</a>
+<a href="#install">Install</a>
+<a href="#faq">FAQ</a>
+
+<a href="https://drive.proton.me/urls/PSP99EVV48#RO6kA5VuDMrN">
+Download
+</a>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<h1>
+Discover <span class="gradient">Matcha Executor</span><br>
+For Windows
+</h1>
+
+<p>
+Matcha is listed by public Roblox LuaVM product directories as a Licensed Windows Executor product with a lifetime access option and no separate key-system gate. The term Executor is important: Executor References operate alongside the Roblox client and should not automatically be described as conventional internal executors. This page summarizes the public listing details and points out why product documentation and version checks matter.
+</p>
+
+<div class="hero-buttons">
+
+<a href="https://drive.proton.me/urls/PSP99EVV48#RO6kA5VuDMrN" class="btn primary">
+Download Matcha
+</a>
+
+<a href="#features" class="btn secondary">
+Explore Features
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat-card">
+<h3>Lifetime</h3>
+<p>License Option Listed</p>
+</div>
+
+<div class="stat-card">
+<h3>No Key</h3>
+<p>No Separate Key-System Gate</p>
+</div>
+
+<div class="stat-card">
+<h3>Executor</h3>
+<p>Product Category</p>
+</div>
+
+<div class="stat-card">
+<h3>Windows</h3>
+<p>Supported Platform</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="features">
+
+<div class="container">
+
+<h2 class="section-title">
+Matcha Executor Features
+</h2>
+
+<p class="section-sub">
+Matcha is best evaluated by its product category, license model and current documentation. Public listings classify Matcha Executor separately from internal script executors, while Matcha-branded LuaVM documentation describes an emulation environment with its own API differences.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+Executor LuaVM product Category
+
+<p>
+Current directory listings identify Matcha as a Windows Executor product. Executor References are distinct from internal executors, and feature compatibility should be judged by the product's own published description.
+</p>
+
+</div>
+
+<div class="feature">
+
+Lifetime License Listing
+
+<p>
+Public storefront listings advertise a lifetime access option for Matcha Executor. Store prices and availability can change, so confirm the exact license, update entitlement and refund terms at checkout.
+</p>
+
+</div>
+
+<div class="feature">
+
+No Key-System Gate
+
+<p>
+Several current listings describe Matcha as having no separate key-system step. A no-key listing does not imply free access; the product is still described as Licensed.
+</p>
+
+</div>
+
+<div class="feature">
+
+Product Documentation
+
+<p>
+Matcha-branded documentation describes a LuaVM emulation environment with globals, drawing, input, scheduler and class references. Check that the documentation belongs to the exact Matcha product and version you intend to use.
+</p>
+
+</div>
+
+<div class="feature">
+
+API Differences
+
+<p>
+The published LuaVM documentation notes differences from standard Roblox behavior, including limitations around Instance creation and HTTP methods. Script compatibility should not be assumed from the name alone.
+</p>
+
+</div>
+
+<div class="feature">
+
+Windows Availability
+
+<p>
+Public product listings identify Windows as a supported platform. Confirm system requirements and supported Roblox builds with the current product documentation.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+What Is Matcha Executor?
+</h2>
+
+<p class="section-sub">
+Matcha appears in public directories as a Licensed Windows Executor Roblox LuaVM product, with a lifetime license option and no key-system gate. Separately, Matcha documentation describes a LuaVM that emulates selected Roblox APIs outside the Roblox process rather than hooking internal engine functions. Because naming and product descriptions can overlap, users should verify the exact official product and documentation before relying on any feature claim.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+Executor Product Model
+
+<p>
+An Executor Roblox LuaVM product runs alongside the game rather than being categorized as an internal executor. This distinction affects which capabilities, APIs and compatibility expectations are relevant.
+</p>
+
+</div>
+
+<div class="feature">
+
+LuaVM Documentation
+
+<p>
+The Matcha LuaVM reference documents scripting globals, drawing, input, scheduling, classes and data types. It also explains that emulation differs from the standard Roblox environment.
+</p>
+
+</div>
+
+<div class="feature">
+
+Known Limitations
+
+<p>
+The published documentation describes unsupported or different behaviors, including Instance.new and certain engine HTTP methods. These notes are important when evaluating whether existing scripts are suitable for the documented environment.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="install">
+
+<div class="container">
+
+<h2 class="section-title">
+How To Evaluate Matcha
+</h2>
+
+<p class="section-sub">
+Check the exact product page and documentation before downloading or purchasing. Matcha-related pages describe more than one technical concept, so confirm that the version, license and feature list refer to the same product.
+</p>
+
+<div class="steps">
+
+<div class="step">
+
+<span>1</span>
+
+Confirm The Product
+
+<p>
+Use the developer's official product page to distinguish Matcha Executor from any separate LuaVM documentation or similarly named distribution.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>2</span>
+
+Check License Terms
+
+<p>
+Review whether the offer is lifetime access, what updates are included, and whether support or future versions require an additional purchase.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>3</span>
+
+Read The API Reference
+
+<p>
+Consult the documentation for the exact Matcha build. Its LuaVM reference lists API differences and limitations that may affect compatibility with scripts written for standard Roblox behavior.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>4</span>
+
+Verify Compatibility
+
+<p>
+Check the latest release notes and supported Windows and Roblox versions. Do not rely on old community posts as proof that a current build is compatible.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Why Compare Matcha?
+</h2>
+
+<p class="section-sub">
+Matcha is frequently compared by its Executor product category, lifetime-license listings and the documentation available for its LuaVM environment. These points are more useful than broad claims that it supports every Roblox script or feature.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+Executor Classification
+
+<p>
+Public directories categorize Matcha Executor as an Executor Windows product. This is not the same product description as a traditional internal executor, so comparisons should account for the distinction.
+</p>
+
+</div>
+
+<div class="feature">
+
+Lifetime Access Option
+
+<p>
+Store listings advertise lifetime access for Matcha. Confirm what 'lifetime' covers, including updates, account access and any limitations written into the seller's terms.
+</p>
+
+</div>
+
+<div class="feature">
+
+Documented API Scope
+
+<p>
+The LuaVM reference provides a concrete view of documented globals, classes and known differences. Use the official reference for technical evaluation rather than unverified feature lists.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Matcha Product Considerations
+</h2>
+
+<div class="grid">
+
+<div class="feature">
+
+Name & Product Clarity
+
+<p>
+Matcha Executor listings and Matcha LuaVM documentation may describe related but not identical product experiences. Verify the exact publisher, version and download source before proceeding.
+</p>
+
+</div>
+
+<div class="feature">
+
+License Conditions
+
+<p>
+A lifetime offer is subject to the seller's terms. Check whether it includes updates, support, transferability and access to future releases.
+</p>
+
+</div>
+
+<div class="feature">
+
+Script Compatibility
+
+<p>
+The LuaVM documentation describes API differences and unsupported behaviors. Existing scripts may require changes or may not work in the documented environment.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Is Matcha Safe?
+</h2>
+
+<p class="section-sub">
+No third-party Roblox LuaVM product is risk-free. Evaluate the publisher, installer, product documentation and account implications. Claims such as 'undetected' should not be treated as a security guarantee or independent certification.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+Use Verified Sources
+
+<p>
+Prefer a developer-controlled website or a store link explicitly identified by the developer. Avoid repackaged downloads and unofficial mirrors.
+</p>
+
+</div>
+
+<div class="feature">
+
+Understand Account Rules
+
+<p>
+Third-party References may conflict with Roblox's Terms of Use and could lead to account moderation. Review the applicable rules before use.
+</p>
+
+</div>
+
+<div class="feature">
+
+Review Technical Limits
+
+<p>
+Read the product's documentation and understand its stated API differences. Do not disable Windows security protections to run an unfamiliar file.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<div class="container">
+
+<h2 class="section-title">
+Frequently Asked Questions
+</h2>
+
+<div class="faq">
+
+<div class="faq-item">
+
+<div class="faq-question">
+Where can I find the Matcha Executor Download?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+No. Public storefronts list Matcha Executor as a Licensed product with a lifetime access option. Prices and availability vary by seller and should be confirmed at checkout.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+Does Matcha use a key system?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Current listings describe Matcha Executor as having no separate key-system gate. A purchase or license may still be required.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+Is Matcha a traditional Roblox executor?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Public listings categorize Matcha Executor as an Executor LuaVM product. Matcha's LuaVM documentation describes Executor emulation rather than a conventional internal executor, so verify which product the page refers to.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+Does Matcha support every Roblox script?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+No universal compatibility claim is supported. The LuaVM documentation lists API differences and limitations, and scripts may depend on behavior that is not implemented in that environment.
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Disclaimer
+</h2>
+
+<div class="feature" style="max-width:1000px;margin:auto;">
+
+<p>
+Matcha is an independent third-party Roblox-related product. This independent Matcha reference is not sponsored by Roblox Corporation and has no official relationship with the software publisher.
+</p>
+
+<br>
+
+<p>
+Roblox is a registered trademark of Roblox Corporation. Third-party References may violate Roblox's Terms of Use and may lead to account moderation. Matcha product names and descriptions are used for identification and informational purposes.
+</p>
+
+<br>
+
+<p>
+Check the publisher identity before opening any package. No Matcha installer or executable is distributed from this page.
+</p>
+
+<br>
+
+<p>
+Documentation, access conditions and supported environments may be revised. Refer to the latest publisher material for the applicable release.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>
+© 2026 Matcha Executor. All Rights Reserved.
+</p>
+
+</div>
+
+</footer>
+
+<div class="sticky-download">
+
+<a href="https://drive.proton.me/urls/PSP99EVV48#RO6kA5VuDMrN">
+Download Matcha
+</a>
+
+</div>
+
+<script>
+
+const faqItems = document.querySelectorAll('.faq-item');
+
+faqItems.forEach(item => {
+
+item.addEventListener('click', () => {
+
+item.classList.toggle('active');
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
